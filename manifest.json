@@ -1,0 +1,15 @@
+{
+  "short_name": "A3 Cell",
+  "name": "Warung Pulsa A3 Cell",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#20d3a5",
+  "background_color": "#07111f"
+}
